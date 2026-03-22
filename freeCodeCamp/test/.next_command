@@ -24,3 +24,4 @@ touch client/assets/fonts/lato-light.ttf
 find clients/assets/fonts
 find client/assets/fonts
 find
+rm --help
