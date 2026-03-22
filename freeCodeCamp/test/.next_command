@@ -25,3 +25,4 @@ find clients/assets/fonts
 find client/assets/fonts
 find
 rm --help
+rm -r fonts
