@@ -43,3 +43,4 @@ more README.md
 cd ..
 la
 ls --color=auto
+mv website website-boilerplate
