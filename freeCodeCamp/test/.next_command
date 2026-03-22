@@ -50,3 +50,4 @@ cp -r toms-website
 cp -h
 cp --help
 cp -r website-boilerplate toms-website
+ls --color=auto
